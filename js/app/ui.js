@@ -167,8 +167,9 @@ function kanjiInfo(box, c) {
     box.appendChild(w);
   }
 }
-function fillBack(c) {
-  var back = $("back"); back.innerHTML = "";
+// Reverso de una tarjeta (también lo usa el buscador, con su propio contenedor)
+export function fillBack(c, back) {
+  back = back || $("back"); back.innerHTML = "";
   back.appendChild(el("div", "tag", GRADE_TAG[c.grade]));
   if (c.word) { fillWordBack(back, c); back.scrollTop = 0; return; }
   back.appendChild(el("div", "kanji-small", c.k));

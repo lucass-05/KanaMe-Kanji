@@ -1,7 +1,7 @@
 /* KanaMe service worker — permite usar la app sin conexión.
    Estrategia "red primero": si hay internet siempre carga la última versión;
    si no, usa la copia guardada. Sube VERSION al publicar cambios grandes. */
-const VERSION = "kaname-v37";
+const VERSION = "kaname-v38";
 const CORE = [
   "./", "index.html", "data/kanji.js", "data/jlpt.js", "site.webmanifest", "icons/icon-192.png", "apple-touch-icon.png",
   "css/app.css",
@@ -14,6 +14,7 @@ const CORE = [
   "js/app/install.js",
   "js/app/lifecycle.js",
   "js/app/reminder.js",
+  "js/app/search.js",
   "js/app/session.js",
   "js/app/settings.js",
   "js/app/srs.js",

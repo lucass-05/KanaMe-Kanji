@@ -24,7 +24,7 @@ export function init() {
     renderLevels(); if (state.current) renderStatus();
   }, 30000);
   document.addEventListener("keydown", function (e) {
-    if (tour || ["sheet", "remSheet", "introSheet", "sizeSheet", "installSheet"].some(function (id) { return $(id).classList.contains("open"); })) return;
+    if (tour || ["sheet", "remSheet", "introSheet", "sizeSheet", "installSheet", "searchSheet", "searchCardSheet"].some(function (id) { return $(id).classList.contains("open"); })) return;
     var m = mode();
     if (m === "browse" && (e.key === "Enter" || e.key === "ArrowRight")) { e.preventDefault(); nextBrowse(); }
     else if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); }

@@ -34,6 +34,7 @@ import { init as initSettings } from "./app/settings.js";
 import { init as initCommands } from "./app/commands.js";
 import { init as initLifecycle } from "./app/lifecycle.js";
 import { init as initInstall } from "./app/install.js";
+import { init as initSearch } from "./app/search.js";
 import { init as initStart } from "./app/start.js";
 
 // Paletas
@@ -70,4 +71,5 @@ initSettings();
 initCommands();
 initLifecycle();
 initInstall();
+initSearch();
 initStart();

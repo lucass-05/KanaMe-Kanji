@@ -45,6 +45,9 @@
       <h1>KanaMe</h1>
     </div>
     <div class="head-right">
+    <button class="icon-btn" id="searchBtn" aria-label="Buscar kanji">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+    </button>
     <button class="streak-btn" id="streakBtn" aria-label="Racha de días"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.6 3.4-1.2 5.3-2.8 7C7.6 10.7 6 12.5 6 15a6 6 0 0 0 12 0c0-2.2-1-4.1-2.3-5.6-.2 1.6-1 2.8-2.2 3.4.4-3.9-.4-7.6-1.5-10.8z"/></svg><span id="streakNum">0</span></button>
     <button class="icon-btn" id="openSettings" aria-label="Progreso y ajustes">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M12 20V4M20 20v-7"/></svg>
@@ -60,6 +63,23 @@
   <div class="progress"><div id="progressBar"></div></div>
 
   <div class="stage" id="stage"></div>
+</div>
+
+<!-- Buscador de kanji y palabras (js/app/search.js) -->
+<div class="sheet-backdrop" id="searchSheet">
+  <div class="sheet search-sheet" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <h2 id="searchTitle">Buscar</h2>
+    <p class="sub">Escribe un kanji o una lectura (on'yomi o kun'yomi) y toca el resultado para ver su tarjeta.</p>
+    <input type="search" id="searchInput" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="日, にち, ひ, たべる…" aria-label="Kanji o lectura">
+    <div class="search-results" id="searchResults"></div>
+    <button class="pill-btn ghost search-close" id="searchClose">Cerrar</button>
+  </div>
+</div>
+<div class="sheet-backdrop search-card-backdrop" id="searchCardSheet">
+  <div class="sheet search-card-sheet" role="dialog" aria-modal="true" aria-label="Tarjeta">
+    <div id="searchCard"></div>
+    <button class="pill-btn ghost search-close" id="searchCardClose">Volver a los resultados</button>
+  </div>
 </div>
 
 <div class="sheet-backdrop" id="sheet">
