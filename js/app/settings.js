@@ -67,7 +67,7 @@ function renderModeSettings() {
     box.appendChild(b);
   });
   $("modeNote").textContent = MODE === "jlpt"
-    ? "Niveles del JLPT del N5 al N1, con sus kanji y su vocabulario. Las palabras tienen su propia tarjeta: al girarla, toca cada kanji para ver su explicación. Tu progreso es el mismo en los dos modos: lo que repases aquí cuenta también en Jōyō. (Listas no oficiales: el JLPT no publica listas desde 2010.)"
+    ? "Niveles del JLPT del N5 al N1: sus kanji y las palabras que se escriben con ellos, que son las que el examen pide leer. Las palabras tienen su propia tarjeta: al girarla, toca cada kanji para ver su explicación. Tu progreso es el mismo en los dos modos: lo que repases aquí cuenta también en Jōyō. (Listas no oficiales: el JLPT no publica listas desde 2010.)"
     : "Los kanji ordenados como los aprenden los niños japoneses: de 1º a 6º de primaria y después el resto de los Jōyō. Tu progreso es el mismo en los dos modos: lo que repases aquí cuenta también en JLPT.";
 }
 function openSheet() { renderModeSettings(); renderStats(); renderSizeSettings(); $("sizeNoteSettings").textContent = "Kanji nuevos que te damos cada día en «Kanji de hoy»."; renderFromSettings(); renderStreakSheet(); renderReminder(); $("sheet").classList.add("open"); }

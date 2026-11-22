@@ -73,9 +73,11 @@ En *Progreso → Modo de estudio* puedes cambiar a los niveles del **JLPT, del N
 
 | N5 | N4 | N3 | N2 | N1 |
 |:---:|:---:|:---:|:---:|:---:|
-| 79 kanji + 432 palabras | +166 + 459 | +367 + 1524 | +367 + 1441 | +1232 + 2173 |
+| 104 kanji + 121 palabras | +181 + 278 | +380 + 1192 | +366 + 1498 | +1199 + 2741 |
 
-Los dos modos comparten el progreso: un kanji que ya has repasado en Jōyō aparece igual de repasado en JLPT, y al revés. «Kanji de hoy» funciona igual en los dos: toma las tarjetas del primer nivel que aún tenga alguna disponible. El JLPT no publica listas oficiales desde 2010; estas se basan en las de Jonathan Waller ([tanos.co.uk](http://www.tanos.co.uk/jlpt/)).
+Solo entran las palabras que se escriben con kanji del nivel (o de niveles anteriores): son las que el examen pregunta en 漢字読み (leer en hiragana una palabra escrita en kanji). Las que usan kanji de un nivel superior pasan a ese nivel, y las que se escriben con kanji que el JLPT no pide (como 椅子 o 石鹸) no se incluyen, porque en el examen aparecen en kana.
+
+Los dos modos comparten el progreso: un kanji que ya has repasado en Jōyō aparece igual de repasado en JLPT, y al revés. «Kanji de hoy» funciona igual en los dos: toma las tarjetas del primer nivel que aún tenga alguna disponible. El JLPT no publica listas oficiales desde 2010. Los kanji salen de las listas oficiales del examen anterior (4級 → N5, 3級 → N4, 2級 → N3 y N2, 1級 → N1), repartidas y completadas con las de Jonathan Waller ([tanos.co.uk](http://www.tanos.co.uk/jlpt/)); 元 está en N5 porque aparece en el [examen de muestra oficial](https://www.jlpt.jp/samples/sample2018/pdf/N5V.pdf).
 
 ## Medallas y paletas
 
@@ -158,7 +160,7 @@ Cómo se organiza el código:
 
 - Lecturas: [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) (EDRDG, CC BY-SA 4.0), vía [kanji-data](https://github.com/davidluzgouveia/kanji-data).
 - Significados en español y palabras de ejemplo: elaboración propia.
-- Niveles JLPT: listas no oficiales de Jonathan Waller ([tanos.co.uk](http://www.tanos.co.uk/jlpt/)), vía [kanji-data](https://github.com/davidluzgouveia/kanji-data) y [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks).
+- Niveles JLPT: listas oficiales del examen anterior a 2010 (Japan Foundation) y listas no oficiales de Jonathan Waller ([tanos.co.uk](http://www.tanos.co.uk/jlpt/)), vía [kanji-data](https://github.com/davidluzgouveia/kanji-data) y [open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks).
 - Listas oficiales: 常用漢字表 (2010) y 学年別漢字配当表 (MEXT, 2020).
 
 ## Licencia
