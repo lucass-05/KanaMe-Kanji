@@ -39,6 +39,7 @@ Tu progreso se guarda solo en el móvil y se comparte entre niveles: lo que ya s
 ## Kanji de hoy, racha y paletas
 
 - **今日 Kanji de hoy.** Cada día, al abrir la app, KanaMe prepara tus kanji (5, 10 o 20, lo eliges la primera vez y puedes cambiarlo en Progreso) elegidos al azar del nivel más sencillo que aún tenga kanji disponibles: los que no has estudiado y los que ya han cumplido su tiempo de espera. Si en ese nivel no quedan suficientes, se completa con el siguiente. La lista se genera una sola vez al día y sin conexión.
+- **🖌️ Letra de pincel opcional.** Las paletas Edo y Kaguya cambian la letra de los kanji a pincel; en *Progreso → Apariencia* puedes desactivarlo para verlos siempre con la letra normal.
 - **🔍 Buscador.** Con la lupa de arriba busca cualquier kanji o palabra escribiendo el propio kanji o una lectura (on'yomi o kun'yomi, en hiragana o katakana). Toca un resultado para ver su tarjeta y gírala para ver la respuesta.
 - **🔥 Racha.** Supera el reto diario (todos los kanji de hoy marcados con ✓; los de ✕ se repiten hasta que te los sepas) para sumar un día a tu racha. En el reto, ✓ «Me lo sé» cuenta como Good y ✕ «Repetir» como Again, así que cada kanji sigue su calendario de repasos desde el primer día.
 - **🔔 Recordatorio diario.** La primera vez que abres la app te ofrece un aviso diario a la hora que elijas. Si ese día ya has hecho tus kanji, no te molesta. La hora se cambia o se desactiva en *Progreso*.

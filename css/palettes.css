@@ -195,8 +195,9 @@ html[data-pal="kin"] .streak-btn { color: #f6d77a; border-color: #b8862a; }
 #decor .mount.land { height: 26vh; }
 #decor .star.star4 { border-radius: 0; background-color: transparent; background-size: contain; background-repeat: no-repeat; filter: drop-shadow(0 0 4px rgba(255, 240, 200, .8)); }
 /* ===== Edo: papel antiguo, tinta y letra de pincel ===== */
-html.brush .kanji-big, html.brush .kanji-small, html.brush .kana, html.brush .gcell b, html.brush .kj,
-html.brush .word .w, html.brush .reading .val, html.brush .today .jp {
+/* (con «plain-font», desde Ajustes, se mantiene la letra normal) */
+html.brush:not(.plain-font) .kanji-big, html.brush:not(.plain-font) .kanji-small, html.brush:not(.plain-font) .kana, html.brush:not(.plain-font) .gcell b, html.brush:not(.plain-font) .kj,
+html.brush:not(.plain-font) .word .w, html.brush:not(.plain-font) .reading .val, html.brush:not(.plain-font) .today .jp {
   font-family: "Yuji Syuku", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; font-weight: 400; }
 html.brush .kanji-big, html.brush .kana { color: #16110c; text-shadow: 0 0 1px rgba(22, 17, 12, .35); }
 html.brush .face, html.brush .card { box-shadow: inset 0 0 0 4px var(--surface), inset 0 0 0 5px rgba(120, 90, 50, .35), 0 6px 24px rgba(90, 60, 30, .18); }

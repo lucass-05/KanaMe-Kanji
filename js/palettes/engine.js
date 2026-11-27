@@ -167,11 +167,14 @@ export function init() {
     document.documentElement.classList.toggle("light", !!pal.light);
     document.documentElement.setAttribute("data-pal", pal.id);
     document.documentElement.classList.toggle("brush", !!pal.font);
+    // Ajustes → «Letra de pincel en las paletas»: si está desactivada, los kanji se ven siempre con la letra normal
+    var plain = false; try { plain = localStorage.getItem("kaname.paletteFont.v1") === "off"; } catch (e) {}
+    document.documentElement.classList.toggle("plain-font", plain);
     // copia para aplicarla antes de pintar la próxima vez que se abra la app (ver index.html)
     try { localStorage.setItem("kaname.paletteBoot", JSON.stringify({ style: document.documentElement.getAttribute("style"), cls: document.documentElement.className, pal: pal.id })); } catch (e) {}
     var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", pal.bg || "#121212");
     var cs = document.querySelector('meta[name="color-scheme"]'); if (cs) cs.setAttribute("content", pal.light ? "light" : "dark");
-    if (pal.font && !document.getElementById("kanameFont")) {
+    if (pal.font && !plain && !document.getElementById("kanameFont")) {
       var lk = document.createElement("link"); lk.id = "kanameFont"; lk.rel = "stylesheet";
       lk.href = "https://fonts.googleapis.com/css2?family=" + pal.font.replace(/ /g, "+") + "&display=swap";
       document.head.appendChild(lk);

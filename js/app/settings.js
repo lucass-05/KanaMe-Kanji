@@ -72,7 +72,20 @@ function renderModeSettings() {
 }
 function openSheet() { renderModeSettings(); renderStats(); renderSizeSettings(); $("sizeNoteSettings").textContent = "Kanji nuevos que te damos cada día en «Kanji de hoy»."; renderFromSettings(); renderStreakSheet(); renderReminder(); $("sheet").classList.add("open"); }
 
+// Letra de pincel de las paletas Edo y Kaguya (la aplica js/palettes/engine.js)
+var FONT_KEY = "kaname.paletteFont.v1";
+function initBrushToggle() {
+  var t = $("brushToggle");
+  t.checked = lsGet(FONT_KEY) !== "off";
+  t.onchange = function () {
+    lsSet(FONT_KEY, t.checked ? "on" : "off");
+    try { window.applyKanamePalette(lsGet(PALETTE_KEY) || "sumi"); } catch (e) {}
+    track("letra-pincel-" + (t.checked ? "si" : "no"));
+  };
+}
+
 export function init() {
+  initBrushToggle();
   $("openSettings").onclick = openSheet;
   $("streakBtn").onclick = openSheet;
   $("closeSettings").onclick = function () { $("sheet").classList.remove("open"); };
